@@ -1,0 +1,1 @@
+print(df_vendas.head(10))
